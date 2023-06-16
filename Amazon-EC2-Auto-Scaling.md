@@ -15,5 +15,8 @@ Amazon EC2 Auto Scaling helps you maintain application availability and lets you
 * **Anticipate changes with machine learning**: Use machine learning to predict and schedule the right number of EC2 instances to anticipate approaching traffic changes.
 
 
-More details...
+
 Source: https://aws.amazon.com/ec2/autoscaling/?nc1=h_ls
+
+
+[Volver a la página principal](https://github.com/lucamufe/ML-Ops-Design/wiki/ML-Ops-Design)
