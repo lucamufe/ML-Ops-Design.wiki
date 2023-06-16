@@ -18,3 +18,7 @@ AWS CodePipeline is a fully managed continuous delivery service that helps you a
 
 
 Source: https://aws.amazon.com/codepipeline/
+
+
+
+[Volver a la página principal](https://github.com/lucamufe/ML-Ops-Design/wiki/ML-Ops-Design)
