@@ -28,3 +28,8 @@ Amazon SageMaker provides purpose-built tools for machine learning operations (M
 
 
 Source: https://aws.amazon.com/sagemaker/
+
+
+
+
+[Volver a la página principal](https://github.com/lucamufe/ML-Ops-Design/wiki/ML-Ops-Design)
