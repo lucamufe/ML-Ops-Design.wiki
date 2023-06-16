@@ -9,7 +9,7 @@ Machine Learning CI/CD
 * Structure a CI/CD pipeline with [AWS CodePipeline](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodePipeline), [AWS CodeCommit](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodeCommit), and [AWS CodeBuild](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodeBuild) for continuous integration and delivery of machine learning models.
 * Version control ML code and configuration [using Git](https://towardsdatascience.com/version-control-your-ml-model-deployment-with-git-using-modelbit-1b3d76411436) and leverage [AWS CodeCommit](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodeCommit) to facilitate collaboration.
 * Use automated [testing frameworks, such as pytest](https://apidog.com/articles/pytest-api-automated-testing-framework/), to ensure code correctness and minimize the likelihood of bugs in production.
-* Contain machine learning models [using Docker](https://www.youtube.com/live/KTd2a1QKlwo?feature=share) and use AWS ECR (Elastic Container Registry) to store and manage container images.
+* Contain machine learning models [using Docker](https://www.youtube.com/live/KTd2a1QKlwo?feature=share) and use [AWS ECR (Elastic Container Registry)](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-Elastic-Container-Registry) to store and manage container images.
 
 Model Validation (Data Drift and Model Drift)
 * Control for relevant variations in data by comparing new input data with a reference data set. Using AWS Lake Formation can help with data profiling and quality monitoring.
