@@ -14,3 +14,7 @@ QuickSight powers millions of dashboard views weekly, so your end users can make
 
 
 Source: https://aws.amazon.com/quicksight/
+
+
+
+[Volver a la página principal](https://github.com/lucamufe/ML-Ops-Design/wiki/ML-Ops-Design)
