@@ -7,7 +7,7 @@ Inference Scalability
 
 Machine Learning CI/CD
 * Structure a CI/CD pipeline with [AWS CodePipeline](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodePipeline), [AWS CodeCommit](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodeCommit), and [AWS CodeBuild](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodeBuild) for continuous integration and delivery of machine learning models.
-* Version control ML code and configuration using [Git](https://towardsdatascience.com/version-control-your-ml-model-deployment-with-git-using-modelbit-1b3d76411436) and leverage [AWS CodeCommit](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodeCommit) to facilitate collaboration.
+* Version control ML code and configuration [using Git](https://towardsdatascience.com/version-control-your-ml-model-deployment-with-git-using-modelbit-1b3d76411436) and leverage [AWS CodeCommit](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodeCommit) to facilitate collaboration.
 * Use automated testing frameworks, such as pytest, to ensure code correctness and minimize the likelihood of bugs in production.
 * Contain machine learning models using Docker and use AWS ECR (Elastic Container Registry) to store and manage container images.
 
