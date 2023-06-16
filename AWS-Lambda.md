@@ -10,10 +10,10 @@ AWS Lambda is a serverless, event-driven compute service that lets you run code 
 ![](https://d1.awsstatic.com/product-marketing/Lambda/Diagrams/product-page-diagram_Lambda-RealTimeFileProcessing.a59577de4b6471674a540b878b0b684e0249a18c.png)
 
 ## Use cases
-**Process data at scale**: Execute code at the capacity you need, as you need it. Scale to match your data volume automatically and enable custom event triggers.
-**Run interactive web and mobile backends**: Combine AWS Lambda with other AWS services to create secure, stable, and scalable online experiences.
-**Enable powerful ML insights**: Preprocess data before feeding it to your machine learning (ML) model. With Amazon Elastic File System (EFS) access, AWS Lambda handles infrastructure management and provisioning to simplify scaling.
-**Create event-driven applications**: Build event-driven functions for easy communication between decoupled services. Reduce costs by running applications during times of peak demand without crashing or over-provisioning resources.
+* **Process data at scale**: Execute code at the capacity you need, as you need it. Scale to match your data volume automatically and enable custom event triggers.
+* **Run interactive web and mobile backends**: Combine AWS Lambda with other AWS services to create secure, stable, and scalable online experiences.
+* **Enable powerful ML insights**: Preprocess data before feeding it to your machine learning (ML) model. With Amazon Elastic File System (EFS) access, AWS Lambda handles infrastructure management and provisioning to simplify scaling.
+* **Create event-driven applications**: Build event-driven functions for easy communication between decoupled services. Reduce costs by running applications during times of peak demand without crashing or over-provisioning resources.
 
 
 
