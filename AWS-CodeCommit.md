@@ -1,0 +1,21 @@
+Securely host highly scalable private Git repositories and collaborate on code.
+* Remove the need to host, maintain, back up, or scale your own source control servers.
+* Customize user-specific access to your repositories with automatically encrypted files in transit.
+* Keep your repositories highly available and accessible with scalable, redundant, and durable architecture.
+* Maintain your repositories close to your build, staging, and production environments on AWS.
+
+## How it works
+AWS CodeCommit is a secure, highly scalable, fully managed source control service that hosts private Git repositories.
+
+![](https://d1.awsstatic.com/products/codecommit/Product-Page-Diagram_AWS-CodeCommit%20(1)2.b33016d587d4c7aa6f132753294929982e2648b4.png)
+
+## Use cases
+* **Collaborate on code**: Implement workflows that include code reviews and feedback by default, and control who can make changes to specific branches.
+* **Use your existing tools**: Keep using your preferred development environment plugins, continuous integration and delivery (CI/CD) systems, and graphical clients.
+* **Receive notifications and custom scripts**: Get Amazon Simple Notification Service (SNS) notifications for events impacting your repositories, and send notifications to create HTTP webhooks.
+* **Create up to 1,000 repositories by default**: Generate up to 25,000 additional repositories by request, and store and version any kind of file.
+
+
+
+
+Source: https://aws.amazon.com/codecommit/?nc1=h_ls
