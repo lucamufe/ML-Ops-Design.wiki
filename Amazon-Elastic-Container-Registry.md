@@ -17,3 +17,6 @@ Amazon Elastic Container Registry (Amazon ECR) is a fully managed container regi
 
 
 Source: https://aws.amazon.com/ecr/
+
+
+[Volver a la página principal](https://github.com/lucamufe/ML-Ops-Design/wiki/ML-Ops-Design)
