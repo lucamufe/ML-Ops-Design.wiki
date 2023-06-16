@@ -6,7 +6,7 @@ Inference Scalability
 * Check resource utilization with [Amazon CloudWatch](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-CloudWatch) and scale automatically based on metrics like CPU usage or request latency.
 
 Machine Learning CI/CD
-* Structure a CI/CD pipeline with [AWS CodePipeline](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodePipeline), AWS CodeCommit, and AWS CodeBuild for continuous integration and delivery of machine learning models.
+* Structure a CI/CD pipeline with [AWS CodePipeline](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodePipeline), [AWS CodeCommit](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-CodeCommit), and AWS CodeBuild for continuous integration and delivery of machine learning models.
 * Version control ML code and configuration using Git and leverage AWS CodeCommit to facilitate collaboration.
 * Use automated testing frameworks, such as pytest, to ensure code correctness and minimize the likelihood of bugs in production.
 * Contain machine learning models using Docker and use AWS ECR (Elastic Container Registry) to store and manage container images.
