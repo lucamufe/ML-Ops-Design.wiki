@@ -24,7 +24,7 @@ I am not an expert in MLOps, however, as a product of my basic knowledge, of wha
 ## Model Continuous Training
 * Structure a periodic training pipeline to retrain the models using the latest available data. For this task you can use [AWS Sagemaker](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-SageMaker-for-MLOps) or also by creating training workflows with [AWS Batch](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-Batch).
 * Structure hyperparameter optimization processes using [AWS Sagemaker Automatic Model Tuning](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-SageMaker-Automatic-Model-Tuning), to boost model performance.
-* Use [AWS CloudWatch Events](https://docs.aws.amazon.com/AmazonCloudWatch/latest/events/WhatIsCloudWatchEvents.html) or AWS Lambda to trigger model training based on specific events.
+* Use [AWS CloudWatch Events](https://docs.aws.amazon.com/AmazonCloudWatch/latest/events/WhatIsCloudWatchEvents.html) or [AWS Lambda](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-Lambda) to trigger model training based on specific events.
 
 ## Monitoring and Observability
 * Maintain complete logging (monitor) using AWS CloudWatch and AWS X-Ray to track system performance, error rates, and latency.
