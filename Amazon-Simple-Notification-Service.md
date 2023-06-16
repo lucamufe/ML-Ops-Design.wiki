@@ -20,3 +20,7 @@ Amazon Simple Notification Service (Amazon SNS) sends notifications two ways, A2
 
 
 Source: https://aws.amazon.com/sns/
+
+
+
+[Volver a la página principal](https://github.com/lucamufe/ML-Ops-Design/wiki/ML-Ops-Design)
