@@ -17,7 +17,7 @@ Model Validation (Data Drift and Model Drift)
 * Use anomaly detection techniques or statistical tests to identify significant changes in data or model performance that allow identifying the need to retrain the model.
 
 Data Versioning
-* Implement a robust version control method by using AWS Glue DataBrew to store and manage different versions of data sets.
+* Implement a robust version control method by using [AWS Glue DataBrew](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-Glue-DataBrew) to store and manage different versions of data sets.
 * Implement ETL processes to ensure consistent and reproducible data transformation and preprocessing.
 * Track metadata associated with each version, such as the data source, preprocessing steps, and applied transformations.
 
