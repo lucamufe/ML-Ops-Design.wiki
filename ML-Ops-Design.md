@@ -12,7 +12,7 @@ Machine Learning CI/CD
 * Contain machine learning models [using Docker](https://www.youtube.com/live/KTd2a1QKlwo?feature=share) and use [AWS ECR (Elastic Container Registry)](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-Elastic-Container-Registry) to store and manage container images.
 
 Model Validation (Data Drift and Model Drift)
-* Control for relevant variations in data by comparing new input data with a reference data set. Using AWS Lake Formation can help with data profiling and quality monitoring.
+* Control for relevant variations in data by comparing new input data with a reference data set. Using [AWS Lake Formation](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-Lake-Formation) can help with data profiling and quality monitoring.
 * Control model deviation by periodically reassessing model performance using relevant metrics and comparing them to predefined thresholds. AWS Sagemaker Model Monitor can be used for this process.
 * Use anomaly detection techniques or statistical tests to identify significant changes in data or model performance that allow identifying the need to retrain the model.
 
