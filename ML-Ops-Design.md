@@ -29,5 +29,5 @@ I am not an expert in MLOps, however, as a product of my basic knowledge, of wha
 ## Monitoring and Observability
 * Maintain complete logging (monitor) using [AWS CloudWatch](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-CloudWatch) and [AWS X-Ray](https://github.com/lucamufe/ML-Ops-Design/wiki/AWS-X-Ray) to track system performance, error rates, and latency.
 * Build dashboards and visualizations with tools like [AWS CloudWatch](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-CloudWatch) or [AWS QuickSight](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-QuickSight) to gain insight into system behavior and identify potential abnormalities or performance issues.
-* Consider alert systems to notify about critical events or anomalies by using [AWS SNS](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-Simple-Notification-Service) and AWS EventBridge.
+* Consider alert systems to notify about critical events or anomalies by using [AWS SNS](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-Simple-Notification-Service) and [AWS EventBridge](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-EventBridge).
 
