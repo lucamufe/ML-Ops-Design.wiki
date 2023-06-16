@@ -20,3 +20,7 @@ AWS Lambda is a serverless, event-driven compute service that lets you run code 
 
 
 Source: https://aws.amazon.com/lambda/
+
+
+
+[Volver a la página principal](https://github.com/lucamufe/ML-Ops-Design/wiki/ML-Ops-Design)
