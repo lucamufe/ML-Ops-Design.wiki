@@ -1,4 +1,3 @@
-                                                                                                       [Volver a la página principal](https://github.com/lucamufe/ML-Ops-Design/wiki/ML-Ops-Design)
 Observe and monitor resources and applications on AWS, on premises, and on other clouds.
 * Collect, access, and analyze your resource and application data using powerful visualization tools.
 * Improve operational performance using alarms and automated actions set to activate at predetermined thresholds.
