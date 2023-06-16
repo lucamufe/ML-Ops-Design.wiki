@@ -1,7 +1,7 @@
 I am not an expert in MLOps, however, as a product of my basic knowledge, of what I have researched and based on the inputs provided, below I list the general aspects to consider in each of the stages:
 
 Inference Scalability
-* With Amazon Elastic Compute Cloud (EC2) Auto Scaling we can to handle variable load and scale the number of instances based on demand.
+* With [Amazon Elastic Compute Cloud (EC2) Auto Scaling](https://github.com/lucamufe/ML-Ops-Design/wiki/Amazon-EC2-Auto-Scaling) we can to handle variable load and scale the number of instances based on demand.
 * An intelligent load balancer, such as AWS Elastic Load Balancing (ELB), can be used to distribute incoming requests evenly across instances.
 * Check resource utilization with Amazon CloudWatch and scale automatically based on metrics like CPU usage or request latency.
 
