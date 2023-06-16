@@ -40,3 +40,7 @@ SageMaker Automatic Model Tuning is integrated into SageMaker JumpStart, providi
 
 
 Source: https://aws.amazon.com/sagemaker/automatic-model-tuning/
+
+
+
+[Volver a la página principal](https://github.com/lucamufe/ML-Ops-Design/wiki/ML-Ops-Design)
