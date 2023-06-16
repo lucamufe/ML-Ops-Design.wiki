@@ -4,7 +4,6 @@ Deliver high-performance production ML models quickly at scale.
 * Integrate ML workflows with CI/CD pipelines for faster time to production.
 * Continuously monitor data and models in production to maintain quality.
 
-How it works
 Amazon SageMaker provides purpose-built tools for machine learning operations (MLOps) to help you automate and standardize processes across the ML lifecycle. Using SageMaker MLOps tools, you can easily train, test, troubleshoot, deploy, and govern ML models at scale to boost productivity of data scientists and ML engineers while maintaining model performance in production.
 
 ![](https://d1.awsstatic.com/Product-Page-Diagram_Amazon-Sagemaker-MLOps.596b7c909d4fa79f94362ec53cb464c739c8e3ed.png)
